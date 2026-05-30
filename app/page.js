@@ -15,7 +15,7 @@ export default function Home() {
 
         <div className="mt-6 flex gap-4">
           <Link
-            href="/dashboard"
+            href="https://ai-mock-interview-system.base44.app/login?from_url=https%3A%2F%2Fai-mock-interview-system.base44.app%2F"
             className="bg-[#6c47ff] text-white px-6 py-3 rounded-xl font-semibold shadow hover:bg-[#5635cc] transition"
           >
             Start Practicing
